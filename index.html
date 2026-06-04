@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互动营销系统 - 微信公众号管理平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        .hero {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        .feature-card {
+            background: white;
+            border-radius: 16px;
+            padding: 35px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+        .feature-card h3 {
+            color: #667eea;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .feature-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+        .section h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .section li {
+            padding: 12px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #555;
+        }
+        .section li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 40px 0;
+            opacity: 0.9;
+        }
+        .tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>🚀 互动营销系统</h1>
+            <p>专业的微信公众号 / 服务号内容管理平台</p>
+            <div style="margin-top: 30px;">
+                <span class="tag">公众号管理</span>
+                <span class="tag">内容运营</span>
+                <span class="tag">粉丝互动</span>
+                <span class="tag">数据分析</span>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>📝 内容管理</h3>
+                <p>支持文章编辑、发布、排版管理，轻松创建吸引人的图文内容，提升粉丝阅读体验。</p>
+            </div>
+            <div class="feature-card">
+                <h3>👥 粉丝管理</h3>
+                <p>全面的粉丝画像分析，了解粉丝兴趣偏好，实现精准营销和个性化内容推送。</p>
+            </div>
+            <div class="feature-card">
+                <h3>📊 数据分析</h3>
+                <p>强大的数据统计功能，实时追踪阅读量、转发量、增长趋势，为运营决策提供依据。</p>
+            </div>
+            <div class="feature-card">
+                <h3>💬 消息互动</h3>
+                <p>高效的粉丝消息管理，支持自动回复、关键词回复，提升粉丝活跃度和粘性。</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎯 营销工具</h3>
+                <p>丰富的营销功能，包括抽奖活动、H5游戏、优惠券发放，助力业务增长。</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔗 多账号管理</h3>
+                <p>支持同时管理多个公众号和服务号，统一后台操作，提高运营效率。</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>核心功能</h2>
+            <ul>
+                <li>微信公众号、服务号内容一键发布与管理</li>
+                <li>智能文章排版与模板库</li>
+                <li>粉丝画像与行为分析</li>
+                <li>消息自动回复与客服系统</li>
+                <li>自定义菜单配置</li>
+                <li>数据报表与运营分析</li>
+                <li>用户标签与分组管理</li>
+                <li>活动创建与推广工具</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>适用场景</h2>
+            <ul>
+                <li>企业微信公众号运营与品牌推广</li>
+                <li>自媒体内容创作与分发</li>
+                <li>电商微店引流与转化</li>
+                <li>线下活动线上预热与传播</li>
+                <li>会员体系与私域流量运营</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 互动营销系统 | 让营销更简单</p>
+        </div>
+    </div>
+</body>
+</html>
